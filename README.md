@@ -12,7 +12,8 @@ Needs:
 
 With Nix, `nix develop` in this folder gives a shell with all of these, at the versions `flake.lock` pins.
 `nix profile add .` installs the same tools for every shell, except the C compiler and make, which on macOS come
-from Apple's command line tools. On Windows, where Nix doesn't run, Mason installs the language servers.
+from Apple's command line tools. The flake covers `aarch64-darwin`, `aarch64-linux`, and `x86_64-linux`.
+On Windows, where Nix doesn't run, Mason installs the language servers.
 
 Clone into `~/.config/nvim` (`~/AppData/Local/nvim` on Windows) and start nvim: lazy.nvim installs the plugins
 and, on Windows, Mason installs the language servers. `lazy-lock.json` pins the plugin versions; `:Lazy update` moves them.
