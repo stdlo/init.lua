@@ -9,6 +9,7 @@
       systems = [
         "aarch64-darwin"
         "aarch64-linux"
+        "x86_64-linux"
       ];
       forEachSystem = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
       # The language servers come from here rather than Mason, so they're pinned by
